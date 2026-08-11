@@ -1,3 +1,10 @@
 # IDE
 .idea/
 .vscode/
+
+# Go
+
+vendor/
+
+# Others
+.env
