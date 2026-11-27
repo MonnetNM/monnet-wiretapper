@@ -8,3 +8,4 @@ vendor/
 
 # Others
 .env
+.DS_Store
